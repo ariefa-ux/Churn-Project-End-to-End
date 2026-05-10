@@ -15,7 +15,7 @@ ENV/
 # finance_data.csv
 
 # Visualizations
-*.png
+# *.png
 *.jpg
 *.jpeg
 
